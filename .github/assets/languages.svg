@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-label="Top Languages">
   <rect width="480" height="240" fill="#0D1117" rx="12"/>
   <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#A371F7">Top Languages</text>
-  <path d="M 110,55 A 75,75 0 1 1 45.51023914129847,168.28930326328083 L 71.30614348477908,152.9735819579685 A 45,45 0 1 0 110,85 Z" fill="#3178C6"/>
-  <path d="M 45.51023914129847,168.28930326328083 A 75,75 0 0 1 54.612621197825646,79.43085654844006 L 76.76757271869539,99.65851392906404 A 45,45 0 0 0 71.30614348477908,152.9735819579685 Z" fill="#AA6746"/>
-  <path d="M 54.612621197825646,79.43085654844006 A 75,75 0 0 1 81.02086672793305,60.82478887058036 L 92.61252003675983,88.49487332234821 A 45,45 0 0 0 76.76757271869539,99.65851392906404 Z" fill="#F1E05A"/>
-  <path d="M 81.02086672793305,60.82478887058036 A 75,75 0 0 1 89.84263418516491,57.759563931223965 L 97.90558051109895,86.65573835873438 A 45,45 0 0 0 92.61252003675983,88.49487332234821 Z" fill="#3572A5"/>
-  <path d="M 89.84263418516491,57.759563931223965 A 75,75 0 0 1 98.37308737282557,55.90671486052159 L 103.02385242369535,85.54402891631295 A 45,45 0 0 0 97.90558051109895,86.65573835873438 Z" fill="#B07219"/>
-  <path d="M 98.37308737282557,55.90671486052159 A 75,75 0 0 1 102.58490105612057,55.36745811877718 L 105.55094063367234,85.2204748712663 A 45,45 0 0 0 103.02385242369535,85.54402891631295 Z" fill="#A371F7"/>
-  <path d="M 102.58490105612057,55.36745811877718 A 75,75 0 0 1 106.70269626739064,55.072516470290296 L 108.02161776043438,85.04350988217418 A 45,45 0 0 0 105.55094063367234,85.2204748712663 Z" fill="#A371F7"/>
-  <path d="M 106.70269626739064,55.072516470290296 A 75,75 0 0 1 109.99999999999999,55 L 109.99999999999999,85 A 45,45 0 0 0 108.02161776043438,85.04350988217418 Z" fill="#89E051"/>
+  <path d="M 110,55 A 75,75 0 1 1 45.299333978094296,167.9318311754365 L 71.17960038685658,152.7590987052619 A 45,45 0 1 0 110,85 Z" fill="#3178C6"/>
+  <path d="M 45.299333978094296,167.9318311754365 A 75,75 0 0 1 54.58230943038309,79.4640764215178 L 76.74938565822985,99.67844585291068 A 45,45 0 0 0 71.17960038685658,152.7590987052619 Z" fill="#AA6746"/>
+  <path d="M 54.58230943038309,79.4640764215178 A 75,75 0 0 1 81.15285998933825,60.769641679352276 L 92.69171599360295,88.46178500761135 A 45,45 0 0 0 76.74938565822985,99.67844585291068 Z" fill="#F1E05A"/>
+  <path d="M 81.15285998933825,60.769641679352276 A 75,75 0 0 1 89.93716137412368,57.733254492318224 L 97.96229682447421,86.63995269539093 A 45,45 0 0 0 92.69171599360295,88.46178500761135 Z" fill="#3572A5"/>
+  <path d="M 89.93716137412368,57.733254492318224 A 75,75 0 0 1 98.42853902622613,55.89803450020756 L 103.05712341573569,85.53882070012455 A 45,45 0 0 0 97.96229682447421,86.63995269539093 Z" fill="#B07219"/>
+  <path d="M 98.42853902622613,55.89803450020756 A 75,75 0 0 1 102.62043604665308,55.36393609079815 L 105.57226162799185,85.21836165447888 A 45,45 0 0 0 103.05712341573569,85.53882070012455 Z" fill="#A371F7"/>
+  <path d="M 102.62043604665308,55.36393609079815 A 75,75 0 0 1 106.71853909902343,55.071820959298876 L 108.03112345941406,85.04309257557932 A 45,45 0 0 0 105.57226162799185,85.21836165447888 Z" fill="#A371F7"/>
+  <path d="M 106.71853909902343,55.071820959298876 A 75,75 0 0 1 110.00000000000006,55 L 110.00000000000003,85 A 45,45 0 0 0 108.03112345941406,85.04309257557932 Z" fill="#89E051"/>
   
       <rect x="220" y="46" width="12" height="12" rx="3" fill="#3178C6"/>
       <text x="240" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">TypeScript</text>
-      <text x="460" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">66.5%</text>
+      <text x="460" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">66.6%</text>
       <rect x="220" y="66" width="12" height="12" rx="3" fill="#AA6746"/>
       <text x="240" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">Solidity</text>
-      <text x="460" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">20.3%</text>
+      <text x="460" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">20.2%</text>
       <rect x="220" y="86" width="12" height="12" rx="3" fill="#F1E05A"/>
       <text x="240" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">JavaScript</text>
       <text x="460" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">6.9%</text>
@@ -24,7 +24,7 @@
       <text x="460" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">2.0%</text>
       <rect x="220" y="126" width="12" height="12" rx="3" fill="#B07219"/>
       <text x="240" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">Java</text>
-      <text x="460" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">1.9%</text>
+      <text x="460" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">1.8%</text>
       <rect x="220" y="146" width="12" height="12" rx="3" fill="#A371F7"/>
       <text x="240" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">Clarity</text>
       <text x="460" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#7D8590" text-anchor="end">0.9%</text>
